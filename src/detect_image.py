@@ -9,7 +9,7 @@ Usage:
 
 import cv2
 import sys
-from detector import MouthLipDetector
+from lip_detector import MouthLipDetector
 
 def detect_in_image(image_path, output_path=None, method='combined', remove_wrinkles=False, strength=0.7):
     """
