@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images - ignore all except sample results
+*.jpg
+*.jpeg
+*.png
+!face_1.jpeg
+!face_2.jpeg
+!face_3.jpeg
+!res_1.jpg
+!res_2.jpg
+!res_3.jpg
+
+# Documentation (not needed in repo)
+*.docx
+
+# Old files
+wrinkle_remover.py
+
+# Output files
+output/
+results/
+debug_*.jpg
