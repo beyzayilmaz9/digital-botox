@@ -2,20 +2,20 @@
 
 A Python-based image processing application that reduces the appearance of facial wrinkles using traditional computer vision techniques. No deep learning required!
 
-## 🎯 Features
+##  Features
 
 - **Eye Area Processing**: Removes crow's feet and under-eye wrinkles
 - **Forehead Smoothing**: Reduces horizontal forehead lines and glabella (frown) lines  
 - **Lip Region Detection**: Detects and processes nasolabial folds
 - **Natural Results**: Preserves skin texture while reducing wrinkle visibility
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **OpenCV** - Image processing and face/eye detection (Haar Cascades)
 - **NumPy** - Numerical operations and array manipulation
 - **Python 3.x** - Core programming language
 
-## 📦 Installation
+##  Installation
 
 1. Clone the repository:
 ```bash
@@ -28,7 +28,7 @@ cd digital-botox
 pip install -r requirements.txt
 ```
 
-## 🚀 Usage
+##  Usage
 
 ### Full Pipeline (All Regions)
 ```bash
@@ -48,7 +48,7 @@ python eye_wrinkle_remover.py input.jpg output.jpg
 python fh_botox.py input.jpg output.jpg
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 digital-botox/
@@ -63,7 +63,7 @@ digital-botox/
 └── [sample images]
 ```
 
-## 🔬 Module Details
+##  Module Details
 
 ### 1. Eye Wrinkle Remover (`eye_wrinkle_remover.py`)
 
@@ -124,7 +124,7 @@ Orchestrates all modules for complete facial wrinkle reduction.
 4. Apply lip region processing (detector)
 5. Blend results and save output
 
-## 📸 Sample Results
+##  Sample Results
 
 | Before | After |
 |--------|-------|
@@ -133,6 +133,6 @@ Orchestrates all modules for complete facial wrinkle reduction.
 | ![Face 3](face_3.jpeg) | ![Result 3](res_3.jpg) |
 
 
-## 📄 License
+##  License
 
 This project is for educational purposes.
